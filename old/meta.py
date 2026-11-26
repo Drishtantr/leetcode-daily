@@ -1,8 +1,6 @@
 #1. palindrome two pointer
 
 def palindrome_normal(s):
-    s = "tab a cat"
-
     s = s.lower().replace(" ", "")
     s = list(s)
     s = [x for x in s if x.isalpha()]
@@ -27,5 +25,6 @@ def palindrome_two_pointers(s):
         r -= 1
     return True
 
+print(palindrome_normal("tab a cat"))
 print(palindrome_two_pointers('ma?dam?'))
         
